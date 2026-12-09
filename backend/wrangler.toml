@@ -1,0 +1,6 @@
+name = "fiquery-api"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+[vars]
+ALLOWED_ORIGINS = "https://YOUR-GITHUB-USERNAME.github.io,http://localhost:8000"
+OPENAI_MODEL = "gpt-5-mini"
